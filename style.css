@@ -1,0 +1,113 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+body {
+  background: #fff7f0;
+  line-height: 1.6;
+}
+
+header {
+  background: #f3c5b0;
+  padding: 15px 30px;
+  text-align: center;
+  font-weight: bold;
+  font-size: 24px;
+  color: #7a4f3a;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.hero {
+  padding: 40px 20px;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+  color: #7a4f3a;
+}
+
+.hero h2 {
+  font-size: 28px;
+  margin: 15px 0;
+  color: #d17a47;
+}
+
+.gallery {
+  padding: 30px 20px;
+  background: #fff0e6;
+  text-align: center;
+}
+
+.gallery-container {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.gallery-container img {
+  max-width: 300px;
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 1px 1px 8px rgba(0,0,0,0.1);
+}
+
+.detail {
+  padding: 30px 20px;
+  text-align: center;
+  font-size: 18px;
+  color: #7a4f3a;
+}
+
+.rsvp {
+  background: #f3c5b0;
+  padding: 30px 20px;
+  text-align: center;
+}
+
+.rsvp form {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.rsvp input, .rsvp select {
+  padding: 10px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+}
+
+.rsvp button {
+  background: #d17a47;
+  color: white;
+  border: none;
+  padding: 12px;
+  font-size: 18px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+footer {
+  background: #7a4f3a;
+  color: white;
+  text-align: center;
+  padding: 15px 0;
+  margin-top: 30px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .gallery-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
